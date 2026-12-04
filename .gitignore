@@ -4,3 +4,6 @@ __pycache__/
 .ipynb_checkpoints/
 models/resnet50.keras
 models/resnet50.keras
+data_det_test/
+models/resnet50.keras
+data_det_test/
