@@ -1,0 +1,13 @@
+{
+  "model": "EfficientNetB0",
+  "test_accuracy": 0.986046511627907,
+  "precision": 0.989247311827957,
+  "recall": 0.9787234042553191,
+  "f1": 0.983957219251337,
+  "roc_auc": 0.998857042377352,
+  "train_time_min": 4.988755997021993,
+  "epochs_run": 25,
+  "params": 4050852,
+  "model_size_mb": 29.067172,
+  "inference_ms_per_image": 22.184323155602744
+}

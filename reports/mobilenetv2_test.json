@@ -1,0 +1,13 @@
+{
+  "model": "MobileNetV2",
+  "test_accuracy": 0.9767441860465116,
+  "precision": 0.978494623655914,
+  "recall": 0.9680851063829787,
+  "f1": 0.9732620320855615,
+  "roc_auc": 0.9985053631088447,
+  "train_time_min": 3.768396345774333,
+  "epochs_run": 25,
+  "params": 2259265,
+  "model_size_mb": 21.888713,
+  "inference_ms_per_image": 18.992268761923146
+}
